@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="تسوق مجموعة بو شيلبي التاسع عشر من بدلات الكتان الفاخرة — Shop Bo Shelby XIX linen suits." />
+  <title>Shop — Bo Shelby XIX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@200;300;400;500;600&family=Cairo:wght@200;300;400;500;600;700;800&family=Noto+Sans+Arabic:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="overrides.css" />
+</head>
+<body>
+
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="custom-cursor-dot" id="cursor-dot"></div>
+
+  <!-- NAV -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-monogram">BS</div>
+        <div class="logo-title">BO SHELBY</div>
+        <div class="logo-divider-wrap">
+          <div class="logo-line"></div>
+          <div class="logo-xix">X I X</div>
+          <div class="logo-line"></div>
+        </div>
+        <div class="logo-sub">LINEN SUITS</div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link" id="nav-home" data-i18n="nav_home">الرئيسية</a></li>
+        <li><a href="shop.html" class="nav-link active" id="nav-collection" data-i18n="nav_shop">المتجر</a></li>
+        <li><a href="about.html" class="nav-link" id="nav-story" data-i18n="nav_story">قصتنا</a></li>
+        <li><a href="index.html#contact" class="nav-link" id="nav-contact" data-i18n="nav_contact">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn" data-lang="en" id="btn-en">EN</button>
+          <button class="lang-btn" data-lang="ar" id="btn-ar">AR</button>
+        </div>
+        <a href="cart.html" class="nav-icon-btn" id="bag-btn" aria-label="Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="bag-count" id="bag-count">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobile-overlay">
+    <button class="overlay-close" id="overlay-close">✕</button>
+    <nav class="mobile-nav">
+      <ul>
+        <li><a href="index.html" class="mobile-nav-link" data-i18n="nav_home">الرئيسية</a></li>
+        <li><a href="shop.html" class="mobile-nav-link" data-i18n="nav_shop">المتجر</a></li>
+        <li><a href="about.html" class="mobile-nav-link" data-i18n="nav_story">قصتنا</a></li>
+        <li><a href="index.html#contact" class="mobile-nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <p class="section-eyebrow" data-i18n="shop_eyebrow">الأتيليه</p>
+    <h1 class="section-title"><span data-i18n="shop_title"></span><em data-i18n="shop_title_em">المجموعة الكاملة</em></h1>
+    <div class="breadcrumbs">
+      <a href="index.html" data-i18n="breadcrumb_home">الرئيسية</a>
+      <span>/</span>
+      <span data-i18n="breadcrumb_shop">المتجر</span>
+    </div>
+  </header>
+
+  <!-- SHOP CONTENT -->
+  <main class="shop-container">
+    <!-- Sidebar Filters -->
+    <aside class="shop-sidebar">
+      <div class="filter-group">
+        <h3 data-i18n="filter_collection">المجموعة</h3>
+        <div class="filter-options">
+          <label class="filter-radio">
+            <input type="radio" name="collection" value="all" checked />
+            <span data-i18n="filter_all_collections">كل المجموعات</span>
+          </label>
+          <label class="filter-radio">
+            <input type="radio" name="collection" value="classic" />
+            <span data-i18n="filter_classic">السلسلة الكلاسيكية</span>
+          </label>
+          <label class="filter-radio">
+            <input type="radio" name="collection" value="coastal" />
+            <span data-i18n="filter_coastal">سلسلة الساحل</span>
+          </label>
+          <label class="filter-radio">
+            <input type="radio" name="collection" value="travel" />
+            <span data-i18n="filter_travel">سلسلة السفر</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3 data-i18n="filter_color">اللون</h3>
+        <div class="filter-color-options">
+          <button class="filter-color-dot active" data-color="all" title="All colors" aria-label="All colors">
+            <span style="background: linear-gradient(45deg, #eee 25%, #888 75%)"></span>
+          </button>
+          <button class="filter-color-dot" data-color="ivory" title="Ivory" aria-label="Ivory">
+            <span style="background: #F5F0E8"></span>
+          </button>
+          <button class="filter-color-dot" data-color="sand" title="Sand" aria-label="Sand">
+            <span style="background: #C4A882"></span>
+          </button>
+          <button class="filter-color-dot" data-color="black" title="Black" aria-label="Black">
+            <span style="background: #1a1a1a"></span>
+          </button>
+          <button class="filter-color-dot" data-color="olive" title="Olive" aria-label="Olive">
+            <span style="background: #7D8C6B"></span>
+          </button>
+          <button class="filter-color-dot" data-color="stone" title="Stone" aria-label="Stone">
+            <span style="background: #8A8A7A"></span>
+          </button>
+          <button class="filter-color-dot" data-color="charcoal" title="Charcoal" aria-label="Charcoal">
+            <span style="background: #2c2c2c"></span>
+          </button>
+          <button class="filter-color-dot" data-color="blue" title="Azure" aria-label="Azure">
+            <span style="background: #A9C3D6"></span>
+          </button>
+          <button class="filter-color-dot" data-color="terracotta" title="Terracotta" aria-label="Terracotta">
+            <span style="background: #C17D62"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3 data-i18n="filter_size">المقاس</h3>
+        <div class="filter-size-options">
+          <button class="filter-size-btn active" data-size="all" data-i18n="filter_all">الكل</button>
+          <button class="filter-size-btn" data-size="S">S</button>
+          <button class="filter-size-btn" data-size="M">M</button>
+          <button class="filter-size-btn" data-size="L">L</button>
+          <button class="filter-size-btn" data-size="XL">XL</button>
+          <button class="filter-size-btn" data-size="XXL">XXL</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Products Section -->
+    <section>
+      <div class="shop-toolbar">
+        <span class="results-count" id="results-count">6 <span data-i18n="products_found">منتجات متاحة</span></span>
+        <div class="shop-sort">
+          <select id="shop-sort-select" aria-label="Sort products">
+            <option value="default" data-i18n="sort_default">الترتيب الافتراضي</option>
+            <option value="price-low" data-i18n="sort_low_high">السعر: من الأقل للأعلى</option>
+            <option value="price-high" data-i18n="sort_high_low">السعر: من الأعلى للأقل</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid" id="shop-products-grid">
+        <!-- Rendered Dynamically -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-monogram">BS</div>
+          <div class="logo-title">BO SHELBY</div>
+          <div class="logo-divider-wrap">
+            <div class="logo-line"></div>
+            <div class="logo-xix">X I X</div>
+            <div class="logo-line"></div>
+          </div>
+          <div class="logo-sub">LINEN SUITS</div>
+        </a>
+        <p class="footer-tagline" data-i18n="footer_tagline">Dressed in silence. Defined by detail.</p>
+      </div>
+
+      <!-- Links: Collection -->
+      <div class="footer-col">
+        <h4 data-i18n="footer_col_collection">Collection</h4>
+        <ul>
+          <li><a href="shop.html" data-i18n="footer_classic">Classic Series</a></li>
+          <li><a href="shop.html" data-i18n="footer_coastal">Coastal Series</a></li>
+          <li><a href="shop.html" data-i18n="footer_travel">Travel Series</a></li>
+        </ul>
+      </div>
+
+      <!-- Links: Brand -->
+      <div class="footer-col">
+        <h4 data-i18n="footer_col_brand">The Brand</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer_story">Our Story</a></li>
+          <li><a href="index.html#contact" data-i18n="footer_contact">Contact</a></li>
+          <li><a href="cart.html" data-i18n="cart_title">Shopping Bag</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-newsletter">
+        <h4 data-i18n="footer_newsletter_title">Stay in the Know</h4>
+        <p data-i18n="footer_newsletter_desc">Quiet updates. New arrivals. Private events.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" data-i18n-placeholder="footer_newsletter_placeholder" placeholder="Your email address" />
+          <button type="submit" data-i18n="footer_newsletter_btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p data-i18n="footer_rights">© 2025 Bo Shelby XIX. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="quick-view-modal" role="dialog">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-inner" id="modal-inner"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toast-msg">Added to bag</span>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
